@@ -149,6 +149,7 @@ const PROGRAMMI = [
   { id: 's1DW79b-S7M', titolo: 'Vigilia di Natale a Termini Imerese: negozio chiuso, vetrina online aperta', tipo: 'Termini Imerese' }
 ];
 let indice = 0, ytPlayer = null;
+Object.defineProperty(window, 'ytPlayer', { get: function () { return ytPlayer; } });
 function aggiornaTesti() {
   document.getElementById('ora-titolo').textContent = PROGRAMMI[indice].tipo + ' — ' + PROGRAMMI[indice].titolo;
   const ul = document.getElementById('a-seguire');
@@ -172,6 +173,7 @@ function avviaTV() {
   document.head.appendChild(tag);
   window.onYouTubeIframeAPIReady = function () {
     ytPlayer = new YT.Player('player', {
+    
       videoId: PROGRAMMI[indice].id,
       playerVars: { autoplay: 1, rel: 0, playsinline: 1 },
       events: { onStateChange: (e) => { if (e.data === YT.PlayerState.ENDED) prossimo(); } }
