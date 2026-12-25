@@ -53,6 +53,8 @@ section.pal h2{font-family:'Poppins',sans-serif;color:#fff;text-align:center}
 .fascia{cursor:pointer}
 .fascia:hover{border-color:#f5c542}
 .fascia .rivedi{display:block;margin-top:8px;color:#7ee787;font-weight:800;font-size:.88rem}
+.fascia .rivedi-meteo{display:block;margin-top:6px;color:#ffd76a;font-weight:800;font-size:.88rem;cursor:pointer}
+
 .info{max-width:980px;margin:10px auto 30px;padding:0 14px;color:#c9d9ec;line-height:1.6;text-align:center}
 footer{padding:10px 14px 30px;text-align:center;color:#8fa8c4;font-size:.9rem}
 </style>
@@ -102,12 +104,12 @@ footer{padding:10px 14px 30px;text-align:center;color:#8fa8c4;font-size:.9rem}
   <h2>🗓️ Palinsesto giornaliero</h2>
   <p style="color:#dbe7f5;max-width:640px;margin:0 auto 14px">⏪ <b>Hai perso qualcosa?</b> Tocca una fascia e il suo video parte subito nel lettore qui sopra: puoi rivederlo per tutta la giornata.</p>
   <div class="fasce">
-    <div class="fascia" data-video="tSJpmvRzDbQ"><b>06:00 – 08:00 · Buongiorno in video</b><span>La guida del mattino e i consigli per partire bene. 🌦️ Meteo alle 07:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-video="tSJpmvRzDbQ"><b>06:00 – 08:00 · Buongiorno in video</b><span>La guida del mattino e i consigli per partire bene. 🌦️ Meteo alle 07:00.</span><span class="rivedi-meteo" data-meteo="0mqJrkQjnUs">🌦️ Rivedi solo il meteo</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="km_CMatyge0"><b>08:00 · 📰 LA NOSTRA RASSEGNA STAMPA del mattino</b><span>Le notizie principali dall'Italia, come un telegiornale vero.</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="QIk-5bGsj-8"><b>08:10 – 12:00 · Termini e guide</b><span>I video delle bellezze di Termini Imerese e le guide utili.</span><span class="rivedi">▶ Rivedi il video</span></div>
-    <div class="fascia" data-video="3MJHhMRcuSw"><b>12:00 – 13:30 · Servizi e app</b><span>Presentazioni di siti, social, app gratuite e offerte. 🌦️ Meteo alle 13:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-video="3MJHhMRcuSw"><b>12:00 – 13:30 · Servizi e app</b><span>Presentazioni di siti, social, app gratuite e offerte. 🌦️ Meteo alle 13:00.</span><span class="rivedi-meteo" data-meteo="0mqJrkQjnUs">🌦️ Rivedi solo il meteo</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="km_CMatyge0"><b>13:30 · 📰 LA NOSTRA RASSEGNA STAMPA del pomeriggio</b><span>Aggiornamento sulle notizie del giorno.</span><span class="rivedi">▶ Rivedi il video</span></div>
-    <div class="fascia" data-video="ZqO6hpv1gF0"><b>13:45 – 17:00 · Guide pratiche</b><span>Video guide utili, una dopo l'altra. 🌦️ Meteo alle 19:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-video="ZqO6hpv1gF0"><b>13:45 – 17:00 · Guide pratiche</b><span>Video guide utili, una dopo l'altra. 🌦️ Meteo alle 19:00.</span><span class="rivedi-meteo" data-meteo="0mqJrkQjnUs">🌦️ Rivedi solo il meteo</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="UybhpX_bGFA"><b>17:00 – 19:00 · Eventi e territorio</b><span>Eventi, feste, fiere e sagre: gli appuntamenti da non perdere.</span><span>I video più visti e le novità del giorno.</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="CrADMpA3ZDY"><b>19:05 – 20:30 · Serata TV</b><span>I video più visti e le novità del giorno.</span><span class="rivedi">▶ Rivedi il video</span></div>
     <div class="fascia" data-video="km_CMatyge0"><b>20:30 · 📰 LA NOSTRA RASSEGNA STAMPA della sera</b><span>L'edizione principale della giornata.</span><span class="rivedi">▶ Rivedi il video</span></div>
@@ -184,6 +186,9 @@ function avviaTV() {
 </script>
 <script src="https://gianlucabisesisocialmediamanager.space/biglietto.js"></script>
 <script>
+document.querySelectorAll('.rivedi-meteo').forEach(function(m){
+  m.addEventListener('click', function(e){ e.stopPropagation(); if (window.ytPlayer && ytPlayer.loadVideoById) { ytPlayer.loadVideoById(m.getAttribute('data-meteo')); var ot=document.getElementById('ora-titolo'); if (ot) ot.textContent='🌦️ Meteo — Le previsioni per Termini Imerese e la Sicilia'; window.scrollTo({top:0,behavior:'smooth'}); } });
+});
 document.querySelectorAll('.fascia[data-video]').forEach(function(f){
   f.addEventListener('click', function(){
     if (window.ytPlayer && ytPlayer.loadVideoById) { ytPlayer.loadVideoById(f.getAttribute('data-video')); var b=f.querySelector('b'); if (b) { var ot=document.getElementById('ora-titolo'); if (ot) ot.textContent=b.textContent; } }
