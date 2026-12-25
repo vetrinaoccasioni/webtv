@@ -50,6 +50,9 @@ section.pal h2{font-family:'Poppins',sans-serif;color:#fff;text-align:center}
 .fascia{background:#12325e;border:1px solid #2a4a75;border-radius:14px;padding:14px 16px}
 .fascia b{color:#ffd970;display:block;font-family:'Poppins',sans-serif;margin-bottom:4px}
 .fascia span{color:#dbe7f5;line-height:1.5;font-size:.95rem}
+.fascia{cursor:pointer}
+.fascia:hover{border-color:#f5c542}
+.fascia .rivedi{display:block;margin-top:8px;color:#7ee787;font-weight:800;font-size:.88rem}
 .info{max-width:980px;margin:10px auto 30px;padding:0 14px;color:#c9d9ec;line-height:1.6;text-align:center}
 footer{padding:10px 14px 30px;text-align:center;color:#8fa8c4;font-size:.9rem}
 </style>
@@ -61,6 +64,7 @@ footer{padding:10px 14px 30px;text-align:center;color:#8fa8c4;font-size:.9rem}
   <nav>
     <a href="index.html">📺 La TV</a>
     <a href="#palinsesto">🗓️ Palinsesto</a>
+    <a href="https://vetrinaoccasioni.site/radio/" target="_blank" rel="noopener">📻 Web Radio</a>
     <a href="account.html">👤 Accedi / Registrati</a>
     <a href="privacy.html">Privacy</a>
   </nav>
@@ -96,17 +100,18 @@ footer{padding:10px 14px 30px;text-align:center;color:#8fa8c4;font-size:.9rem}
 
 <section class="pal" id="palinsesto">
   <h2>🗓️ Palinsesto giornaliero</h2>
+  <p style="color:#dbe7f5;max-width:640px;margin:0 auto 14px">⏪ <b>Hai perso qualcosa?</b> Tocca una fascia e il suo video parte subito nel lettore qui sopra: puoi rivederlo per tutta la giornata.</p>
   <div class="fasce">
-    <div class="fascia"><b>06:00 – 08:00 · Buongiorno in video</b><span>La guida del mattino e i consigli per partire bene. 🌦️ Meteo alle 07:00.</span></div>
-    <div class="fascia"><b>08:00 · 📰 TG NAZIONALE del mattino</b><span>Le notizie principali dall'Italia, come un telegiornale vero.</span></div>
-    <div class="fascia"><b>08:10 – 12:00 · Termini e guide</b><span>I video delle bellezze di Termini Imerese e le guide utili.</span></div>
-    <div class="fascia"><b>12:00 – 13:30 · Servizi e app</b><span>Presentazioni di siti, social, app gratuite e offerte. 🌦️ Meteo alle 13:00.</span></div>
-    <div class="fascia"><b>13:30 · 📰 TG NAZIONALE del pomeriggio</b><span>Aggiornamento sulle notizie del giorno.</span></div>
-    <div class="fascia"><b>13:45 – 19:00 · Guide pratiche e pomeriggio</b><span>Video guide utili e rotazione mista. 🌦️ Meteo alle 19:00.</span></div>
-    <div class="fascia"><b>19:05 – 20:30 · Serata TV</b><span>I video più visti e le novità del giorno.</span></div>
-    <div class="fascia"><b>20:30 · 📰 TG NAZIONALE della sera</b><span>L'edizione principale della giornata.</span></div>
-    <div class="fascia"><b>20:45 – 06:00 · Serata e notte</b><span>Rotazione completa, in ordine libero.</span></div>
-    <div class="fascia" style="background:#7f1d1d;border-color:#f5c542"><b>🚨 EDIZIONE STRAORDINARIA</b><span>In caso di notizie gravissime — terremoti importanti, lutti nazionali, grandi eventi — la programmazione si interrompe per l'edizione straordinaria.</span></div>
+    <div class="fascia" data-video="Iw8abAl872Q"><b>06:00 – 08:00 · Buongiorno in video</b><span>La guida del mattino e i consigli per partire bene. 🌦️ Meteo alle 07:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-link="https://www.youtube.com/channel/UC78x9OPtwN9Pk2uN23TRkEw/videos"><b>08:00 · 📰 TG NAZIONALE del mattino</b><span>Le notizie principali dall'Italia, come un telegiornale vero.</span><span class="rivedi">📺 Tutti i video sul canale</span></div>
+    <div class="fascia" data-video="s1DW79b-S7M"><b>08:10 – 12:00 · Termini e guide</b><span>I video delle bellezze di Termini Imerese e le guide utili.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-video="PkZitSXabLA"><b>12:00 – 13:30 · Servizi e app</b><span>Presentazioni di siti, social, app gratuite e offerte. 🌦️ Meteo alle 13:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-link="https://www.youtube.com/channel/UC78x9OPtwN9Pk2uN23TRkEw/videos"><b>13:30 · 📰 TG NAZIONALE del pomeriggio</b><span>Aggiornamento sulle notizie del giorno.</span><span class="rivedi">📺 Tutti i video sul canale</span></div>
+    <div class="fascia" data-video="dRhrlmf70Cs"><b>13:45 – 19:00 · Guide pratiche e pomeriggio</b><span>Video guide utili e rotazione mista. 🌦️ Meteo alle 19:00.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-video="CrADMpA3ZDY"><b>19:05 – 20:30 · Serata TV</b><span>I video più visti e le novità del giorno.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-link="https://www.youtube.com/channel/UC78x9OPtwN9Pk2uN23TRkEw/videos"><b>20:30 · 📰 TG NAZIONALE della sera</b><span>L'edizione principale della giornata.</span><span class="rivedi">📺 Tutti i video sul canale</span></div>
+    <div class="fascia" data-video="JnpP9Dn1m1g"><b>20:45 – 06:00 · Serata e notte</b><span>Rotazione completa, in ordine libero.</span><span class="rivedi">▶ Rivedi il video</span></div>
+    <div class="fascia" data-link="https://www.youtube.com/channel/UC78x9OPtwN9Pk2uN23TRkEw/videos" style="background:#7f1d1d;border-color:#f5c542"><b>🚨 EDIZIONE STRAORDINARIA</b><span>In caso di notizie gravissime — terremoti importanti, lutti nazionali, grandi eventi — la programmazione si interrompe per l'edizione straordinaria.</span><span class="rivedi">📺 Tutti i video sul canale</span></div>
   </div>
 </section>
 
@@ -174,5 +179,16 @@ function avviaTV() {
 }
 </script>
 <script src="https://gianlucabisesisocialmediamanager.space/biglietto.js"></script>
+<script>
+document.querySelectorAll('.fascia[data-video]').forEach(function(f){
+  f.addEventListener('click', function(){
+    if (window.ytPlayer && ytPlayer.loadVideoById) { ytPlayer.loadVideoById(f.getAttribute('data-video')); }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+document.querySelectorAll('.fascia[data-link]').forEach(function(f){
+  f.addEventListener('click', function(){ window.open(f.getAttribute('data-link'), '_blank'); });
+});
+</script>
 </body>
 </html>
