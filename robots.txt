@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vetrinaoccasioni.site/webtv/sitemap.xml
